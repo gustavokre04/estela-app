@@ -1,18 +1,6 @@
 {
-  "generated": "2026-11-28T12:18:21",
+  "generated": "2026-11-29T08:18:03",
   "hrv": [
-    {
-      "date": "2026-10-30",
-      "src": "garmin",
-      "val": 111,
-      "readings": null,
-      "sleep": 8.7,
-      "sleepScore": 87,
-      "recovery": 90,
-      "rhr": 42,
-      "stress": 25,
-      "bb": 100
-    },
     {
       "date": "2026-10-31",
       "src": "garmin",
@@ -364,10 +352,22 @@
       "readings": null,
       "sleep": 8.2,
       "sleepScore": 73,
-      "recovery": 49,
+      "recovery": 50,
       "rhr": 49,
-      "stress": 11,
+      "stress": 27,
       "bb": 97
+    },
+    {
+      "date": "2026-11-29",
+      "src": "garmin",
+      "val": 94,
+      "readings": null,
+      "sleep": 7.4,
+      "sleepScore": 78,
+      "recovery": 70,
+      "rhr": null,
+      "stress": null,
+      "bb": null
     }
   ],
   "activities": [
