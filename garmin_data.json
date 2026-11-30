@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:31:01",
+  "generated": "2026-11-30T16:34:03",
   "hrv": [
     {
       "date": "2026-11-01",
@@ -363,13 +363,25 @@
       "readings": null,
       "sleep": 8.8,
       "sleepScore": 82,
-      "recovery": 75,
+      "recovery": 56,
       "rhr": 44,
       "stress": 11,
       "bb": 100
     }
   ],
   "activities": [
+    {
+      "date": "2026-11-30",
+      "type": "indoor cycling",
+      "dur": 90,
+      "dist": null,
+      "hr": 150,
+      "gload": 108,
+      "te_aer": 3.4,
+      "te_ana": 0.5,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-11-27",
       "type": "strength training",
