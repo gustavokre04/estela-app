@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T10:09:25",
+  "generated": "2026-12-02T12:04:20",
   "hrv": [
     {
       "date": "2026-11-03",
@@ -138,11 +138,6 @@
     {
       "date": "2026-11-14",
       "src": "garmin",
-      "val": 62,
-      "readings": null,
-      "sleep": 3.3,
-      "napMin": 45,
-      "sleepScore": 35,
       "recovery": 1,
       "rhr": 54,
       "stress": 55,
@@ -351,13 +346,51 @@
       "readings": null,
       "sleep": 7.2,
       "sleepScore": 54,
-      "recovery": 43,
+      "recovery": 40,
       "rhr": 48,
-      "stress": 20,
+      "stress": 26,
       "bb": 90
+    },
+    {
+      "date": "2026-12-02",
+      "src": "garmin",
+      "val": 101,
+      "readings": null,
+      "sleep": 8.6,
+      "sleepScore": 86,
+      "recovery": 69,
+      "rhr": 46,
+      "stress": 14,
+      "bb": 100
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-01",
+      "type": "strength training",
+      "dur": 48,
+      "dist": null,
+      "hr": 99,
+      "gload": null,
+      "te_aer": 0.3,
+      "te_ana": null,
+      "sets": {
+        "TRICEPS_EXTENSION": 105
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "indoor cycling",
+      "dur": 13,
+      "dist": null,
+      "hr": 135,
+      "gload": 22,
+      "te_aer": 2.0,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-01",
       "type": "strength training",
