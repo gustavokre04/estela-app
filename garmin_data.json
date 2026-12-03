@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:37:33",
+  "generated": "2026-12-03T13:55:26",
   "hrv": [
     {
       "date": "2026-11-04",
@@ -366,7 +366,7 @@
       "recovery": 73,
       "rhr": 48,
       "stress": 16,
-      "bb": null
+      "bb": 92
     }
   ],
   "activities": [
