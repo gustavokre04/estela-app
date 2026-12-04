@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-03T20:30:51",
+  "generated": "2026-12-04T08:38:53",
   "hrv": [
-    {
-      "date": "2026-11-04",
-      "src": "garmin",
-      "val": 97,
-      "readings": null,
-      "sleep": 8.3,
-      "sleepScore": 76,
-      "recovery": 75,
-      "rhr": 47,
-      "stress": 36,
-      "bb": 89
-    },
     {
       "date": "2026-11-05",
       "src": "garmin",
@@ -910,42 +898,6 @@
       "hr": 132,
       "gload": 20,
       "te_aer": 1.9,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "indoor cycling",
-      "dur": 10,
-      "dist": null,
-      "hr": 135,
-      "gload": 22,
-      "te_aer": 2.0,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "walking",
-      "dur": 13,
-      "dist": 0.31,
-      "hr": 75,
-      "gload": null,
-      "te_aer": null,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "indoor cycling",
-      "dur": 10,
-      "dist": null,
-      "hr": 132,
-      "gload": 24,
-      "te_aer": 2.0,
       "te_ana": null,
       "sets": null,
       "src": "garmin"
