@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T08:38:53",
+  "generated": "2026-12-04T11:48:13",
   "hrv": [
     {
       "date": "2026-11-05",
@@ -354,8 +354,20 @@
       "sleepScore": 77,
       "recovery": 54,
       "rhr": 48,
-      "stress": 35,
+      "stress": 41,
       "bb": 92
+    },
+    {
+      "date": "2026-12-04",
+      "src": "garmin",
+      "val": 77,
+      "readings": null,
+      "sleep": 7.2,
+      "sleepScore": 75,
+      "recovery": 55,
+      "rhr": 50,
+      "stress": 26,
+      "bb": 71
     }
   ],
   "activities": [
