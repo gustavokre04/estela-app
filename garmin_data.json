@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-04T21:08:20",
+  "generated": "2026-12-05T09:34:13",
   "hrv": [
-    {
-      "date": "2026-11-05",
-      "src": "garmin",
-      "val": 87,
-      "readings": null,
-      "sleep": 8.0,
-      "sleepScore": 81,
-      "recovery": 75,
-      "rhr": 48,
-      "stress": 39,
-      "bb": 77
-    },
     {
       "date": "2026-11-06",
       "src": "garmin",
@@ -364,13 +352,36 @@
       "readings": null,
       "sleep": 7.2,
       "sleepScore": 75,
-      "recovery": 55,
+      "recovery": 63,
       "rhr": 50,
-      "stress": 26,
+      "stress": 33,
       "bb": 71
+    },
+    {
+      "date": "2026-12-05",
+      "src": "garmin",
+      "sleep": null,
+      "rhr": 51,
+      "stress": 18,
+      "bb": 15
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-04",
+      "type": "strength training",
+      "dur": 20,
+      "dist": null,
+      "hr": 113,
+      "gload": 15,
+      "te_aer": 0.9,
+      "te_ana": 0.3,
+      "sets": {
+        "FLYE": 270,
+        "CARDIO": 55
+      },
+      "src": "garmin"
+    },
     {
       "date": "2026-12-03",
       "type": "strength training",
@@ -856,54 +867,6 @@
     },
     {
       "date": "2026-11-06",
-      "type": "indoor cycling",
-      "dur": 12,
-      "dist": null,
-      "hr": 132,
-      "gload": 20,
-      "te_aer": 1.9,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "indoor cycling",
-      "dur": 12,
-      "dist": null,
-      "hr": 129,
-      "gload": 19,
-      "te_aer": 1.8,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "strength training",
-      "dur": 30,
-      "dist": null,
-      "hr": 86,
-      "gload": null,
-      "te_aer": 0.1,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "strength training",
-      "dur": 8,
-      "dist": null,
-      "hr": 93,
-      "gload": null,
-      "te_aer": 0.1,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-05",
       "type": "indoor cycling",
       "dur": 12,
       "dist": null,
