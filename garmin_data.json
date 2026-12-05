@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T16:53:29",
+  "generated": "2026-12-04T21:08:20",
   "hrv": [
     {
       "date": "2026-11-05",
@@ -141,11 +141,29 @@
       "val": 91,
       "readings": null,
       "sleep": 7.7,
-      "sleepScore": 84
+      "sleepScore": 84,
+      "recovery": 27,
+      "rhr": 50,
+      "stress": 38,
+      "bb": 84
+    },
+    {
+      "date": "2026-11-17",
+      "src": "garmin",
+      "val": 93,
+      "readings": null,
+      "sleep": 8.2,
+      "sleepScore": 90,
+      "recovery": 60,
+      "rhr": 49,
+      "stress": 39,
+      "bb": 83
     },
     {
       "date": "2026-11-18",
       "src": "garmin",
+      "val": 101,
+      "readings": null,
       "sleep": 6.5,
       "napMin": 15,
       "sleepScore": 78,
@@ -199,11 +217,30 @@
       "readings": null,
       "sleep": 5.4,
       "sleepScore": 61,
-      "recovery": 32
+      "recovery": 32,
+      "rhr": 52,
+      "stress": 36,
+      "bb": 59
+    },
+    {
+      "date": "2026-11-23",
+      "src": "garmin",
+      "val": 88,
+      "readings": null,
+      "sleep": 7.8,
+      "sleepScore": 87,
+      "recovery": 64,
+      "rhr": 48,
+      "stress": 34,
+      "bb": 88
     },
     {
       "date": "2026-11-24",
       "src": "garmin",
+      "val": 101,
+      "readings": null,
+      "sleep": 7.2,
+      "sleepScore": 68,
       "recovery": 32,
       "rhr": 47,
       "stress": 32,
@@ -229,11 +266,18 @@
       "readings": null,
       "sleep": 8.3,
       "sleepScore": 96,
-      "recovery": 65
+      "recovery": 65,
+      "rhr": 45,
+      "stress": 29,
+      "bb": 100
     },
     {
       "date": "2026-11-27",
       "src": "garmin",
+      "val": 86,
+      "readings": null,
+      "sleep": 7.0,
+      "sleepScore": 85,
       "recovery": 52,
       "rhr": 49,
       "stress": 30,
