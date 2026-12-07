@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T11:25:00",
+  "generated": "2026-12-07T12:24:58",
   "hrv": [
     {
       "date": "2026-11-08",
@@ -359,6 +359,18 @@
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-07",
+      "type": "indoor cycling",
+      "dur": 52,
+      "dist": null,
+      "hr": 151,
+      "gload": 145,
+      "te_aer": 3.5,
+      "te_ana": 2.3,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-05",
       "type": "strength training",
