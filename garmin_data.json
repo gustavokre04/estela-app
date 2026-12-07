@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T12:38:44",
+  "generated": "2026-12-07T20:40:58",
   "hrv": [
     {
       "date": "2026-11-08",
@@ -366,7 +366,7 @@
       "sleepScore": 81,
       "recovery": 58,
       "rhr": 48,
-      "stress": 18,
+      "stress": 23,
       "bb": 100
     }
   ],
