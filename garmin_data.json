@@ -1,19 +1,6 @@
 {
-  "generated": "2026-12-07T23:27:38",
+  "generated": "2026-12-08T08:35:30",
   "hrv": [
-    {
-      "date": "2026-11-08",
-      "src": "garmin",
-      "val": 73,
-      "readings": null,
-      "sleep": 7.2,
-      "napMin": 15,
-      "sleepScore": 75,
-      "recovery": 43,
-      "rhr": 52,
-      "stress": 45,
-      "bb": 53
-    },
     {
       "date": "2026-11-09",
       "src": "garmin",
@@ -847,34 +834,10 @@
       "te_ana": 0.5,
       "sets": null,
       "src": "garmin"
-    },
-    {
-      "date": "2026-11-08",
-      "type": "walking",
-      "dur": 1,
-      "dist": 0.0,
-      "hr": 109,
-      "gload": null,
-      "te_aer": null,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-08",
-      "type": "strength training",
-      "dur": 17,
-      "dist": null,
-      "hr": 111,
-      "gload": 9,
-      "te_aer": 0.8,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
     }
   ],
   "extras": {
-    "vo2max": 56.0,
+    "vo2max": null,
     "lactate_threshold": null
   }
 }
