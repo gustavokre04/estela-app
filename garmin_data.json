@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T10:26:33",
+  "generated": "2026-12-08T16:48:51",
   "hrv": [
     {
       "date": "2026-11-09",
@@ -30,8 +30,6 @@
       "src": "garmin",
       "val": 93,
       "readings": null,
-      "sleep": 7.7,
-      "sleepScore": 80,
       "recovery": 16,
       "rhr": 46,
       "stress": 47,
@@ -363,13 +361,25 @@
       "readings": null,
       "sleep": 7.6,
       "sleepScore": 85,
-      "recovery": 74,
+      "recovery": 54,
       "rhr": 46,
-      "stress": 10,
+      "stress": 18,
       "bb": 98
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-08",
+      "type": "running",
+      "dur": 44,
+      "dist": 8.0,
+      "hr": 159,
+      "gload": 114,
+      "te_aer": 3.4,
+      "te_ana": 0.3,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-07",
       "type": "running",
@@ -849,7 +859,7 @@
     }
   ],
   "extras": {
-    "vo2max": null,
+    "vo2max": 56.0,
     "lactate_threshold": null
   }
 }
