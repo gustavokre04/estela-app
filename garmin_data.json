@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:40:58",
+  "generated": "2026-12-07T23:27:38",
   "hrv": [
     {
       "date": "2026-11-08",
@@ -364,13 +364,25 @@
       "readings": null,
       "sleep": 6.9,
       "sleepScore": 81,
-      "recovery": 58,
+      "recovery": 68,
       "rhr": 48,
-      "stress": 23,
+      "stress": 41,
       "bb": 100
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-07",
+      "type": "running",
+      "dur": 7,
+      "dist": 1.25,
+      "hr": 136,
+      "gload": 18,
+      "te_aer": 1.5,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-07",
       "type": "indoor cycling",
@@ -862,7 +874,7 @@
     }
   ],
   "extras": {
-    "vo2max": null,
+    "vo2max": 56.0,
     "lactate_threshold": null
   }
 }
