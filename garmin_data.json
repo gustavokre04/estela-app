@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T12:31:59",
+  "generated": "2026-12-09T20:13:28",
   "hrv": [
     {
       "date": "2026-11-10",
@@ -363,13 +363,30 @@
       "readings": null,
       "sleep": 6.7,
       "sleepScore": 75,
-      "recovery": 57,
+      "recovery": 61,
       "rhr": 49,
-      "stress": 22,
+      "stress": 34,
       "bb": 89
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-09",
+      "type": "strength training",
+      "dur": 25,
+      "dist": null,
+      "hr": 113,
+      "gload": 14,
+      "te_aer": 0.9,
+      "te_ana": 0.3,
+      "sets": {
+        "ROW": 86,
+        "LUNGE": 0,
+        "PLANK": 37,
+        "PULL_UP": 120
+      },
+      "src": "garmin"
+    },
     {
       "date": "2026-12-08",
       "type": "running",
