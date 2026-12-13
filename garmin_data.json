@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T13:15:01",
+  "generated": "2026-12-13T17:22:32",
   "hrv": [
     {
       "date": "2026-11-14",
@@ -265,8 +265,6 @@
       "src": "garmin",
       "val": 90,
       "readings": null,
-      "sleep": 7.0,
-      "sleepScore": 83,
       "recovery": 71,
       "rhr": 48,
       "stress": 24,
@@ -366,11 +364,23 @@
       "sleepScore": 80,
       "recovery": 1,
       "rhr": 51,
-      "stress": 19,
+      "stress": 21,
       "bb": 74
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-13",
+      "type": "running",
+      "dur": 9,
+      "dist": 1.88,
+      "hr": 165,
+      "gload": 47,
+      "te_aer": 2.4,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-13",
       "type": "running",
