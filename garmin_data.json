@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-12T18:57:42",
+  "generated": "2026-12-13T13:15:01",
   "hrv": [
-    {
-      "date": "2026-11-13",
-      "src": "garmin",
-      "val": 98,
-      "readings": null,
-      "sleep": 6.9,
-      "sleepScore": 81,
-      "recovery": 32,
-      "rhr": 49,
-      "stress": 46,
-      "bb": 83
-    },
     {
       "date": "2026-11-14",
       "src": "garmin",
@@ -167,6 +155,8 @@
       "src": "garmin",
       "val": 93,
       "readings": null,
+      "sleep": 8.3,
+      "sleepScore": 96,
       "recovery": 65,
       "rhr": 45,
       "stress": 29,
@@ -287,6 +277,8 @@
       "src": "garmin",
       "val": 92,
       "readings": null,
+      "sleep": 7.9,
+      "sleepScore": 85,
       "recovery": 78,
       "rhr": 45,
       "stress": 21,
@@ -362,11 +354,47 @@
       "sleepScore": 43,
       "recovery": 5,
       "rhr": 51,
-      "stress": 33,
+      "stress": 41,
       "bb": 45
+    },
+    {
+      "date": "2026-12-13",
+      "src": "garmin",
+      "val": 67,
+      "readings": null,
+      "sleep": 7.5,
+      "sleepScore": 80,
+      "recovery": 1,
+      "rhr": 51,
+      "stress": 19,
+      "bb": 74
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-13",
+      "type": "running",
+      "dur": 46,
+      "dist": 10.0,
+      "hr": 168,
+      "gload": 231,
+      "te_aer": 4.1,
+      "te_ana": 2.9,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "strength training",
+      "dur": 71,
+      "dist": null,
+      "hr": 88,
+      "gload": null,
+      "te_aer": 0.2,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-12",
       "type": "running",
@@ -786,46 +814,10 @@
         "TRICEPS_EXTENSION": 46
       },
       "src": "garmin"
-    },
-    {
-      "date": "2026-11-13",
-      "type": "walking",
-      "dur": 26,
-      "dist": 0.24,
-      "hr": 97,
-      "gload": null,
-      "te_aer": 0.3,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-13",
-      "type": "strength training",
-      "dur": 24,
-      "dist": null,
-      "hr": 124,
-      "gload": 19,
-      "te_aer": 1.5,
-      "te_ana": 0.3,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-13",
-      "type": "indoor cycling",
-      "dur": 31,
-      "dist": null,
-      "hr": 153,
-      "gload": 89,
-      "te_aer": 3.3,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
     }
   ],
   "extras": {
-    "vo2max": 55.0,
+    "vo2max": 57.0,
     "lactate_threshold": null
   }
 }
