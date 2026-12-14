@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T10:24:49",
+  "generated": "2026-12-14T14:16:16",
   "hrv": [
     {
       "date": "2026-11-15",
@@ -354,11 +354,35 @@
       "sleepScore": 80,
       "recovery": 1,
       "rhr": 51,
-      "stress": 35,
+      "stress": 34,
       "bb": 74
+    },
+    {
+      "date": "2026-12-14",
+      "src": "garmin",
+      "val": 74,
+      "readings": null,
+      "sleep": 7.4,
+      "sleepScore": 84,
+      "recovery": 4,
+      "rhr": 50,
+      "stress": 17,
+      "bb": 85
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-14",
+      "type": "indoor rowing",
+      "dur": 5,
+      "dist": null,
+      "hr": 149,
+      "gload": 17,
+      "te_aer": 1.4,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-13",
       "type": "running",
