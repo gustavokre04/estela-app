@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T21:34:15",
+  "generated": "2026-12-13T22:41:30",
   "hrv": [
     {
       "date": "2026-11-14",
@@ -363,6 +363,7 @@
       "val": 67,
       "readings": null,
       "sleep": 7.5,
+      "napMin": 75,
       "sleepScore": 80,
       "recovery": 1,
       "rhr": 51,
