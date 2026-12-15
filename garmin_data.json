@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T10:53:05",
+  "generated": "2026-12-15T11:19:35",
   "hrv": [
     {
       "date": "2026-11-16",
@@ -352,10 +352,491 @@
       "readings": null,
       "sleep": 7.4,
       "sleepScore": 84,
-      "recovery": 20
+      "recovery": 20,
+      "rhr": 50,
+      "stress": 28,
+      "bb": 85
     }
   ],
-  "activities": [],
+  "activities": [
+    {
+      "date": "2026-12-14",
+      "type": "skate skiing ws",
+      "dur": 1,
+      "dist": null,
+      "hr": 110,
+      "gload": null,
+      "te_aer": null,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "strength training",
+      "dur": 41,
+      "dist": null,
+      "hr": 89,
+      "gload": null,
+      "te_aer": 0.3,
+      "te_ana": null,
+      "sets": {
+        "CURL": 133
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "indoor rowing",
+      "dur": 5,
+      "dist": null,
+      "hr": 149,
+      "gload": 17,
+      "te_aer": 1.4,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "running",
+      "dur": 9,
+      "dist": 1.88,
+      "hr": 165,
+      "gload": 47,
+      "te_aer": 2.4,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "running",
+      "dur": 46,
+      "dist": 10.0,
+      "hr": 168,
+      "gload": 231,
+      "te_aer": 4.1,
+      "te_ana": 2.9,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "strength training",
+      "dur": 71,
+      "dist": null,
+      "hr": 88,
+      "gload": null,
+      "te_aer": 0.2,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "running",
+      "dur": 40,
+      "dist": 7.63,
+      "hr": 170,
+      "gload": 182,
+      "te_aer": 3.7,
+      "te_ana": 2.5,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "running",
+      "dur": 28,
+      "dist": 5.01,
+      "hr": 152,
+      "gload": 78,
+      "te_aer": 3.1,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "strength training",
+      "dur": 25,
+      "dist": null,
+      "hr": 113,
+      "gload": 14,
+      "te_aer": 0.9,
+      "te_ana": 0.3,
+      "sets": {
+        "ROW": 86,
+        "LUNGE": 0,
+        "PLANK": 37,
+        "PULL_UP": 120
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "running",
+      "dur": 44,
+      "dist": 8.0,
+      "hr": 159,
+      "gload": 114,
+      "te_aer": 3.4,
+      "te_ana": 0.3,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "running",
+      "dur": 7,
+      "dist": 1.25,
+      "hr": 136,
+      "gload": 18,
+      "te_aer": 1.5,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "indoor cycling",
+      "dur": 52,
+      "dist": null,
+      "hr": 151,
+      "gload": 145,
+      "te_aer": 3.5,
+      "te_ana": 2.3,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "strength training",
+      "dur": 37,
+      "dist": null,
+      "hr": 88,
+      "gload": null,
+      "te_aer": 0.4,
+      "te_ana": null,
+      "sets": {
+        "ROW": 212,
+        "PULL_UP": 26
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "treadmill running",
+      "dur": 4,
+      "dist": 0.05,
+      "hr": 98,
+      "gload": null,
+      "te_aer": 0.1,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "indoor cycling",
+      "dur": 2,
+      "dist": null,
+      "hr": 112,
+      "gload": null,
+      "te_aer": 0.1,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "strength training",
+      "dur": 20,
+      "dist": null,
+      "hr": 113,
+      "gload": 15,
+      "te_aer": 0.9,
+      "te_ana": 0.3,
+      "sets": {
+        "FLYE": 270,
+        "CARDIO": 55
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "strength training",
+      "dur": 7,
+      "dist": null,
+      "hr": 150,
+      "gload": 35,
+      "te_aer": 2.0,
+      "te_ana": 0.8,
+      "sets": {
+        "ROW": 139
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "indoor cycling",
+      "dur": 35,
+      "dist": null,
+      "hr": 157,
+      "gload": 118,
+      "te_aer": 3.6,
+      "te_ana": 0.1,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "strength training",
+      "dur": 48,
+      "dist": null,
+      "hr": 99,
+      "gload": null,
+      "te_aer": 0.3,
+      "te_ana": null,
+      "sets": {
+        "TRICEPS_EXTENSION": 105
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "indoor cycling",
+      "dur": 13,
+      "dist": null,
+      "hr": 135,
+      "gload": 22,
+      "te_aer": 2.0,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "strength training",
+      "dur": 9,
+      "dist": null,
+      "hr": 92,
+      "gload": null,
+      "te_aer": 0.1,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "indoor cycling",
+      "dur": 90,
+      "dist": null,
+      "hr": 150,
+      "gload": 108,
+      "te_aer": 3.4,
+      "te_ana": 0.5,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "strength training",
+      "dur": 7,
+      "dist": null,
+      "hr": 138,
+      "gload": 15,
+      "te_aer": 1.1,
+      "te_ana": 0.2,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "indoor cycling",
+      "dur": 37,
+      "dist": null,
+      "hr": 153,
+      "gload": 109,
+      "te_aer": 3.5,
+      "te_ana": 0.9,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-26",
+      "type": "strength training",
+      "dur": 8,
+      "dist": null,
+      "hr": 91,
+      "gload": null,
+      "te_aer": 0.1,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-26",
+      "type": "indoor cycling",
+      "dur": 75,
+      "dist": null,
+      "hr": 146,
+      "gload": 75,
+      "te_aer": 3.1,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-24",
+      "type": "strength training",
+      "dur": 17,
+      "dist": null,
+      "hr": 133,
+      "gload": 31,
+      "te_aer": 2.0,
+      "te_ana": 0.9,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-24",
+      "type": "indoor cycling",
+      "dur": 30,
+      "dist": null,
+      "hr": 155,
+      "gload": 107,
+      "te_aer": 3.3,
+      "te_ana": 1.9,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "strength training",
+      "dur": 20,
+      "dist": null,
+      "hr": 102,
+      "gload": 8,
+      "te_aer": 0.4,
+      "te_ana": 0.3,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-22",
+      "type": "strength training",
+      "dur": 10,
+      "dist": null,
+      "hr": 118,
+      "gload": 7,
+      "te_aer": 0.6,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-22",
+      "type": "indoor cycling",
+      "dur": 30,
+      "dist": null,
+      "hr": 142,
+      "gload": 49,
+      "te_aer": 2.7,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-21",
+      "type": "strength training",
+      "dur": 23,
+      "dist": null,
+      "hr": 103,
+      "gload": 10,
+      "te_aer": 0.8,
+      "te_ana": 0.1,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "indoor cycling",
+      "dur": 45,
+      "dist": null,
+      "hr": 145,
+      "gload": 61,
+      "te_aer": 2.9,
+      "te_ana": 0.2,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "strength training",
+      "dur": 21,
+      "dist": null,
+      "hr": 106,
+      "gload": 9,
+      "te_aer": 0.7,
+      "te_ana": 0.1,
+      "sets": {
+        "SQUAT": 114,
+        "CHOP": 200,
+        "TRICEPS_EXTENSION": 70
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "strength training",
+      "dur": 20,
+      "dist": null,
+      "hr": 129,
+      "gload": 21,
+      "te_aer": 1.8,
+      "te_ana": 0.3,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "indoor cycling",
+      "dur": 40,
+      "dist": null,
+      "hr": 162,
+      "gload": 134,
+      "te_aer": 3.9,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "strength training",
+      "dur": 13,
+      "dist": null,
+      "hr": 96,
+      "gload": null,
+      "te_aer": 0.2,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "indoor cycling",
+      "dur": 60,
+      "dist": null,
+      "hr": 146,
+      "gload": 99,
+      "te_aer": 3.4,
+      "te_ana": 0.5,
+      "sets": null,
+      "src": "garmin"
+    }
+  ],
   "extras": {
     "vo2max": null,
     "lactate_threshold": null
