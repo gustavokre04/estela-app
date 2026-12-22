@@ -1,56 +1,6 @@
 {
-  "generated": "2026-12-18T12:30:57",
+  "generated": "2026-12-22T19:12:17",
   "hrv": [
-    {
-      "date": "2026-11-19",
-      "src": "garmin",
-      "val": 88,
-      "readings": null,
-      "sleep": 4.8,
-      "napMin": 75,
-      "sleepScore": 59,
-      "recovery": 31,
-      "rhr": 50,
-      "stress": 37,
-      "bb": 56
-    },
-    {
-      "date": "2026-11-20",
-      "src": "garmin",
-      "val": 95,
-      "readings": null,
-      "sleep": 9.0,
-      "sleepScore": 89,
-      "recovery": 36,
-      "rhr": 47,
-      "stress": 37,
-      "bb": 96
-    },
-    {
-      "date": "2026-11-21",
-      "src": "garmin",
-      "val": 99,
-      "readings": null,
-      "sleep": 7.8,
-      "napMin": 49,
-      "sleepScore": 89,
-      "recovery": 67,
-      "rhr": 46,
-      "stress": 34,
-      "bb": 95
-    },
-    {
-      "date": "2026-11-22",
-      "src": "garmin",
-      "val": 77,
-      "readings": null,
-      "sleep": 5.4,
-      "sleepScore": 61,
-      "recovery": 32,
-      "rhr": 52,
-      "stress": 36,
-      "bb": 59
-    },
     {
       "date": "2026-11-23",
       "src": "garmin",
@@ -343,9 +293,162 @@
       "rhr": 47,
       "stress": 27,
       "bb": 93
+    },
+    {
+      "date": "2026-12-17",
+      "src": "garmin",
+      "val": 94,
+      "readings": null,
+      "sleep": 6.8,
+      "sleepScore": 79,
+      "recovery": 58,
+      "rhr": 46,
+      "stress": 22,
+      "bb": 98
+    },
+    {
+      "date": "2026-12-18",
+      "src": "garmin",
+      "val": 76,
+      "readings": null,
+      "sleep": 4.8,
+      "napMin": 13,
+      "sleepScore": 59,
+      "recovery": 35,
+      "rhr": 50,
+      "stress": 29,
+      "bb": 68
+    },
+    {
+      "date": "2026-12-19",
+      "src": "garmin",
+      "val": 94,
+      "readings": null,
+      "sleep": 9.0,
+      "sleepScore": 96,
+      "recovery": 62,
+      "rhr": 43,
+      "stress": 26,
+      "bb": 100
+    },
+    {
+      "date": "2026-12-20",
+      "src": "garmin",
+      "val": 51,
+      "readings": null,
+      "sleep": 3.3,
+      "sleepScore": 39,
+      "recovery": 12,
+      "rhr": 54,
+      "stress": 38,
+      "bb": 22
+    },
+    {
+      "date": "2026-12-21",
+      "src": "garmin",
+      "val": 97,
+      "readings": null,
+      "sleep": 7.5,
+      "sleepScore": 81,
+      "recovery": 60,
+      "rhr": 47,
+      "stress": 23,
+      "bb": 92
+    },
+    {
+      "date": "2026-12-22",
+      "src": "garmin",
+      "val": 86,
+      "readings": null,
+      "sleep": 8.6,
+      "napMin": 20,
+      "sleepScore": 90,
+      "recovery": 82,
+      "rhr": 46,
+      "stress": 22,
+      "bb": 100
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-22",
+      "type": "strength training",
+      "dur": 63,
+      "dist": null,
+      "hr": 96,
+      "gload": null,
+      "te_aer": 0.4,
+      "te_ana": null,
+      "sets": {
+        "TRICEPS_EXTENSION": 197,
+        "ROW": 30,
+        "FLYE": 81,
+        "PULL_UP": 99
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "strength training",
+      "dur": 34,
+      "dist": null,
+      "hr": 84,
+      "gload": null,
+      "te_aer": 0.1,
+      "te_ana": null,
+      "sets": {
+        "LUNGE": 71
+      },
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "paddelball",
+      "dur": 43,
+      "dist": 0.87,
+      "hr": 96,
+      "gload": null,
+      "te_aer": 0.4,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "paddelball",
+      "dur": 48,
+      "dist": 1.28,
+      "hr": 107,
+      "gload": 10,
+      "te_aer": 0.8,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "running",
+      "dur": 18,
+      "dist": 3.71,
+      "hr": 160,
+      "gload": 66,
+      "te_aer": 2.9,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "strength training",
+      "dur": 41,
+      "dist": null,
+      "hr": 96,
+      "gload": null,
+      "te_aer": 0.4,
+      "te_ana": null,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-16",
       "type": "strength training",
@@ -769,70 +872,6 @@
       "te_aer": 0.4,
       "te_ana": 0.3,
       "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "strength training",
-      "dur": 10,
-      "dist": null,
-      "hr": 118,
-      "gload": 7,
-      "te_aer": 0.6,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "indoor cycling",
-      "dur": 30,
-      "dist": null,
-      "hr": 142,
-      "gload": 49,
-      "te_aer": 2.7,
-      "te_ana": null,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "strength training",
-      "dur": 23,
-      "dist": null,
-      "hr": 103,
-      "gload": 10,
-      "te_aer": 0.8,
-      "te_ana": 0.1,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "indoor cycling",
-      "dur": 45,
-      "dist": null,
-      "hr": 145,
-      "gload": 61,
-      "te_aer": 2.9,
-      "te_ana": 0.2,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "strength training",
-      "dur": 21,
-      "dist": null,
-      "hr": 106,
-      "gload": 9,
-      "te_aer": 0.7,
-      "te_ana": 0.1,
-      "sets": {
-        "SQUAT": 114,
-        "CHOP": 200,
-        "TRICEPS_EXTENSION": 70
-      },
       "src": "garmin"
     }
   ],
