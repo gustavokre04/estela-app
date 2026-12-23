@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-22T23:53:59",
+  "generated": "2026-12-23T08:38:30",
   "hrv": [
-    {
-      "date": "2026-11-23",
-      "src": "garmin",
-      "val": 88,
-      "readings": null,
-      "sleep": 7.8,
-      "sleepScore": 87,
-      "recovery": 64,
-      "rhr": 48,
-      "stress": 34,
-      "bb": 88
-    },
     {
       "date": "2026-11-24",
       "src": "garmin",
@@ -324,6 +312,8 @@
       "src": "garmin",
       "val": 94,
       "readings": null,
+      "sleep": 9.0,
+      "sleepScore": 96,
       "recovery": 62,
       "rhr": 43,
       "stress": 26,
@@ -363,7 +353,7 @@
       "sleepScore": 90,
       "recovery": 70,
       "rhr": 46,
-      "stress": 28,
+      "stress": 33,
       "bb": 100
     }
   ],
@@ -869,18 +859,6 @@
       "gload": 107,
       "te_aer": 3.3,
       "te_ana": 1.9,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "strength training",
-      "dur": 20,
-      "dist": null,
-      "hr": 102,
-      "gload": 8,
-      "te_aer": 0.4,
-      "te_ana": 0.3,
       "sets": null,
       "src": "garmin"
     }
