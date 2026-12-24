@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-24T05:50:36",
+  "generated": "2026-12-24T14:29:00",
   "hrv": [
-    {
-      "date": "2026-11-24",
-      "src": "garmin",
-      "val": 101,
-      "readings": null,
-      "sleep": 7.2,
-      "sleepScore": 68,
-      "recovery": 32,
-      "rhr": 47,
-      "stress": 32,
-      "bb": 94
-    },
     {
       "date": "2026-11-25",
       "src": "garmin",
@@ -116,6 +104,9 @@
       "src": "garmin",
       "val": 92,
       "readings": null,
+      "sleep": 6.4,
+      "napMin": 20,
+      "sleepScore": 77,
       "recovery": 54,
       "rhr": 48,
       "stress": 41,
@@ -358,10 +349,26 @@
       "src": "garmin",
       "val": 77,
       "readings": null,
+      "sleep": 7.7,
+      "napMin": 25,
+      "sleepScore": 82,
       "recovery": 79,
       "rhr": 50,
-      "stress": 29,
+      "stress": 31,
       "bb": 77
+    },
+    {
+      "date": "2026-12-24",
+      "src": "garmin",
+      "val": 78,
+      "readings": null,
+      "sleep": 4.0,
+      "napMin": 56,
+      "sleepScore": 51,
+      "recovery": 58,
+      "rhr": 50,
+      "stress": 19,
+      "bb": 64
     }
   ],
   "activities": [
@@ -768,7 +775,9 @@
       "gload": null,
       "te_aer": 0.3,
       "te_ana": null,
-      "sets": null,
+      "sets": {
+        "TRICEPS_EXTENSION": 105
+      },
       "src": "garmin"
     },
     {
@@ -854,34 +863,10 @@
       "te_ana": null,
       "sets": null,
       "src": "garmin"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "strength training",
-      "dur": 17,
-      "dist": null,
-      "hr": 133,
-      "gload": 31,
-      "te_aer": 2.0,
-      "te_ana": 0.9,
-      "sets": null,
-      "src": "garmin"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "indoor cycling",
-      "dur": 30,
-      "dist": null,
-      "hr": 155,
-      "gload": 107,
-      "te_aer": 3.3,
-      "te_ana": 1.9,
-      "sets": null,
-      "src": "garmin"
     }
   ],
   "extras": {
-    "vo2max": null,
+    "vo2max": 57.0,
     "lactate_threshold": null
   }
 }
