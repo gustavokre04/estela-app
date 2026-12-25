@@ -1,19 +1,6 @@
 {
-  "generated": "2026-12-24T18:22:58",
+  "generated": "2026-12-25T13:09:07",
   "hrv": [
-    {
-      "date": "2026-11-25",
-      "src": "garmin",
-      "val": 84,
-      "readings": null,
-      "sleep": 6.3,
-      "napMin": 30,
-      "sleepScore": 73,
-      "recovery": 50,
-      "rhr": 51,
-      "stress": 30,
-      "bb": 73
-    },
     {
       "date": "2026-11-26",
       "src": "garmin",
@@ -363,11 +350,11 @@
       "val": 78,
       "readings": null,
       "sleep": 4.0,
-      "napMin": 56,
+      "napMin": 81,
       "sleepScore": 51,
       "recovery": 51,
       "rhr": 50,
-      "stress": 23,
+      "stress": 29,
       "bb": 64
     }
   ],
@@ -878,7 +865,7 @@
     }
   ],
   "extras": {
-    "vo2max": 57.0,
+    "vo2max": null,
     "lactate_threshold": null
   }
 }
