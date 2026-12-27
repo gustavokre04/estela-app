@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T13:30:31",
+  "generated": "2026-12-27T17:47:10",
   "hrv": [
     {
       "date": "2026-11-28",
@@ -368,11 +368,23 @@
       "sleepScore": 38,
       "recovery": 25,
       "rhr": 52,
-      "stress": 37,
+      "stress": 39,
       "bb": 35
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-27",
+      "type": "hiking",
+      "dur": 121,
+      "dist": 5.61,
+      "hr": 103,
+      "gload": 20,
+      "te_aer": 1.6,
+      "te_ana": 0.1,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-26",
       "type": "walking",
