@@ -1,18 +1,6 @@
 {
-  "generated": "2026-12-28T21:56:19",
+  "generated": "2026-12-29T11:26:54",
   "hrv": [
-    {
-      "date": "2026-11-29",
-      "src": "garmin",
-      "val": 94,
-      "readings": null,
-      "sleep": 7.4,
-      "sleepScore": 78,
-      "recovery": 70,
-      "rhr": 48,
-      "stress": 31,
-      "bb": 100
-    },
     {
       "date": "2026-11-30",
       "src": "garmin",
@@ -42,9 +30,6 @@
       "src": "garmin",
       "val": 101,
       "readings": null,
-      "sleep": 8.6,
-      "napMin": 30,
-      "sleepScore": 86,
       "recovery": 69,
       "rhr": 46,
       "stress": 29,
@@ -92,8 +77,6 @@
       "src": "garmin",
       "val": 92,
       "readings": null,
-      "sleep": 7.9,
-      "sleepScore": 85,
       "recovery": 78,
       "rhr": 45,
       "stress": 21,
@@ -366,13 +349,33 @@
       "readings": null,
       "sleep": 8.0,
       "sleepScore": 92,
-      "recovery": 67,
+      "recovery": 53,
       "rhr": 44,
-      "stress": 16,
+      "stress": 27,
       "bb": 98
+    },
+    {
+      "date": "2026-12-29",
+      "src": "garmin",
+      "sleep": null,
+      "rhr": 52,
+      "stress": 50,
+      "bb": 19
     }
   ],
   "activities": [
+    {
+      "date": "2026-12-28",
+      "type": "treadmill running",
+      "dur": 26,
+      "dist": 5.0,
+      "hr": 142,
+      "gload": 50,
+      "te_aer": 2.4,
+      "te_ana": 0.4,
+      "sets": null,
+      "src": "garmin"
+    },
     {
       "date": "2026-12-28",
       "type": "strength training",
